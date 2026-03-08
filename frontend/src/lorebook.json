@@ -1,0 +1,51 @@
+[
+  {
+    "start": 2.4,
+    "end": 4.5,
+    "ai_context": "The guard refers to C-137, which designates the show's main Rick within the infinite multiverse. This deep lore detail was first established in Season 1, Episode 10, 'Close Rick-counters of the Rick Kind'.",
+    "subtitle_text": "S1E10 Lore: C-137 Rick identified.",
+    "audio_src": "/audio/rick_cue_1.wav"
+  },
+  {
+    "start": 4.6,
+    "end": 8.7,
+    "ai_context": "The characters mention the newly elected President Morty, who is actually the series antagonist, Evil Morty. This chilling reveal ties back to events from Season 1, Episode 10, and Season 3, Episode 7.",
+    "subtitle_text": "S1E10/S3E7 Lore: Evil Morty referenced.",
+    "audio_src": "/audio/rick_cue_2.wav"
+  },
+  {
+    "start": 8.8,
+    "end": 13.9,
+    "ai_context": "Rick mentions destroying the Citadel, acknowledging his past reckless actions. This specifically references Season 3, Episode 1, when Rick C-137 teleported the station directly into a Galactic Federation prison.",
+    "subtitle_text": "S3E1 Lore: Citadel's past destruction.",
+    "audio_src": "/audio/rick_cue_3.wav"
+  },
+  {
+    "start": 14.0,
+    "end": 21.9,
+    "ai_context": "The dialogue about the Citadel running on 'canon' is a clever meta-joke breaking the fourth wall. It acknowledges that Citadel episodes usually drive the show's main, overarching continuity forward.",
+    "subtitle_text": "Meta-Joke: Citadel runs on series 'canon'.",
+    "audio_src": "/audio/rick_cue_4.wav"
+  },
+  {
+    "start": 22.0,
+    "end": 28.9,
+    "ai_context": "The opulent dining room is the exact setting where President Morty coldly assassinated the Shadow Council of Ricks. This intense scene served as the climax of Season 3, Episode 7.",
+    "subtitle_text": "S3E7 Lore: Shadow Council assassination room.",
+    "audio_src": "/audio/rick_cue_5.wav"
+  },
+  {
+    "start": 29.0,
+    "end": 32.9,
+    "ai_context": "Rick exhibits his classic cynical humor by casually using his Morty as an unwitting poison tester. It is a grim but humorous nod to their characteristically imbalanced dynamic.",
+    "subtitle_text": "Joke: Morty used as a poison tester.",
+    "audio_src": "/audio/rick_cue_6.wav"
+  },
+  {
+    "start": 33.0,
+    "end": 40.0,
+    "ai_context": "President Morty is shown wearing a tie with rolled-up sleeves, purposefully projecting a relatable, folksy image. This visual design cleverly mimics real-world politicians attempting to look approachable and ready to work.",
+    "subtitle_text": "Visual Cue: The 'working politician' look.",
+    "audio_src": "/audio/rick_cue_7.wav"
+  }
+]

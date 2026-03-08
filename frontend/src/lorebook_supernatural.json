@@ -1,0 +1,30 @@
+[
+    {
+        "start": 1.0,
+        "end": 3.0,
+        "ai_context": "Dean affectionately hits Sam on his injury in a display of brotherly horseplay, establishing their physical and rough-and-tumble sibling dynamic.",
+        "subtitle_text": "Character Detail: Dean playfully hits Sam's injury.",
+        "audio_src": "/audio/supernatural_cue_1.wav"
+    },
+    {
+        "start": 8.0,
+        "end": 11.0,
+        "ai_context": "Dean sarcastically mocks Sam for trying to shoot a ghost, pointing out the logical flaw that incorporeal spirits cannot be harmed by standard physical bullets.",
+        "subtitle_text": "Lore Joke: Ghosts are immune to physical bullets.",
+        "audio_src": "/audio/supernatural_cue_2.wav"
+    },
+    {
+        "start": 12.0,
+        "end": 16.0,
+        "ai_context": "The classic rock song 'Highway to Hell' begins playing, effectively establishing the series' signature musical style and a rebellious road-trip tone.",
+        "subtitle_text": "Music Cue: 'Highway to Hell' begins playing.",
+        "audio_src": "/audio/supernatural_cue_3.wav"
+    },
+    {
+        "start": 17.0,
+        "end": 20.0,
+        "ai_context": "Dean humorously threatens Sam with bodily harm if he damages the vehicle, highlighting Dean's intense and iconic obsession with his beloved car.",
+        "subtitle_text": "Character Joke: Dean's protective obsession with his car.",
+        "audio_src": "/audio/supernatural_cue_4.wav"
+    }
+]

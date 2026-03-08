@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(pip show:*)",
+      "Bash(echo:*)",
+      "Bash(python:*)",
+      "Bash(tasklist:*)",
+      "Bash(MSYS_NO_PATHCONV=1 tasklist:*)",
+      "Bash(wmic process:*)",
+      "Bash(powershell:*)",
+      "Bash(netstat:*)",
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "Bash(where ffmpeg:*)",
+      "Bash(\"C:/Users/aldom/Desktop/antigravity/hackathon-companion/frontend/src/lorebook_supernatural.json\":*)",
+      "Bash(ls:*)",
+      "Bash(node:*)",
+      "Bash(pip install:*)",
+      "Bash(gh auth:*)",
+      "Bash(git:*)",
+      "Bash(where gh:*)",
+      "Bash(winget install:*)"
+    ]
+  }
+}

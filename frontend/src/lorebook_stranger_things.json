@@ -1,0 +1,26 @@
+[
+  {
+    "start": 10.5,
+    "end": 12.5,
+    "ai_context": "Despite facing a terrifying, otherworldly monster, the character Lucas bravely relies on his trusty, albeit silly, childhood slingshot. It highlights his courage and resourcefulness in a desperate situation.",
+    "subtitle_text": "Character Detail: Lucas uses his classic slingshot."
+  },
+  {
+    "start": 12.6,
+    "end": 15.5,
+    "ai_context": "As he draws the slingshot back, the character tightly closes his eyes, likely attempting to block out the overwhelming fear of the creature nearby. This humanizes him, showing his vulnerability beneath the bravery.",
+    "subtitle_text": "Character Detail: Lucas closes his eyes in fear."
+  },
+  {
+    "start": 20.0,
+    "end": 23.0,
+    "ai_context": "The character cleverly targets a bright red balloon in the distance to create a sudden, loud noise. This quick thinking serves as a vital distraction to draw the monster's attention away from their vulnerable hiding spot.",
+    "subtitle_text": "Tactical Move: Popping a balloon for distraction."
+  },
+  {
+    "start": 26.0,
+    "end": 31.5,
+    "ai_context": "The massive, terrifying creature is successfully lured away by the popping noise, buying the group precious time to survive. Another character cautiously watches from cover, emphasizing the sheer scale and horror of the threat they face.",
+    "subtitle_text": "Plot Progression: The distraction works."
+  }
+]

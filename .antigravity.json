@@ -1,0 +1,8 @@
+{
+    "terminal": {
+        "executionPolicy": "requestReview"
+    },
+    "agent": {
+        "reviewPolicy": "requestReview"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "permissions": {
+        "deny": [
+            "Read(.env*)",
+            "Write(.env*)"
+        ]
+    },
+    "customSettings": {
+        "ENABLE_TOOL_SEARCH": "auto:0"
+    }
+}

@@ -870,3 +870,26 @@ text you the report.'"
 - `frontend/src/lorebook_stranger_things.json` — New (4 entries)
 - `frontend/src/VoiceCompanion.tsx` — Import, SHOW_MAP wiring, optional `audio_src` guard
 - `backend/server.py` — Research handler rewrite, system instruction update
+
+## 2026-03-08 — Cloud Infrastructure PoC (Pre-Deadline Sprint)
+
+### What was built
+Created `cloud_infrastructure/` directory with two proof-of-concept scripts to
+demonstrate the cloud-native deployment path described in the project pitch.
+
+### Firestore Ingestion Script (`upload_to_firestore.py`)
+Proves the **Asynchronous Ingestion Pipeline** from Amendment 11 (A2A Swarm
+Architecture). Reads `lorebook.json` and uploads each timed cue entry as a
+document to a Firestore `media_metadata` collection. Uses `cue_{start}` as
+document IDs for idempotent re-runs. Rich emoji terminal logging matches the
+project's existing console style.
+
+### Cloud Run Deployment Script (`deploy_backend.sh`)
+A `gcloud run deploy` command using CNCF Buildpacks (`--source ./backend`) —
+no Dockerfile required. Includes `--set-env-vars` placeholders for
+`GOOGLE_API_KEY`, `Maps_API_KEY`, and `DEMO_MODE`. Configured for
+`us-central1`, port 8000, 512Mi memory, 300s timeout.
+
+### Key Files Created
+- `cloud_infrastructure/upload_to_firestore.py` — Firestore ingestion PoC
+- `cloud_infrastructure/deploy_backend.sh` — Cloud Run deployment script
